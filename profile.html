@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NovaBank | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Profile</h2>
+
+  <div class="profile-box">
+    <p><strong>Name:</strong> Jamal</p>
+    <p><strong>Account Type:</strong> Savings</p>
+    <p><strong>Status:</strong> Active</p>
+  </div>
+
+  <button onclick="locked()">Edit Profile</button>
+  <button onclick="locked()">Security Settings</button>
+  <button onclick="logout()" class="danger">Logout</button>
+
+</div>
+
+<div class="bottom-nav">
+  <span onclick="goHome()">Home</span>
+  <span onclick="locked()">Services</span>
+  <span class="active">Profile</span>
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <p>This feature is unavailable in prototype mode.</p>
+    <button onclick="closeModal()">OK</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

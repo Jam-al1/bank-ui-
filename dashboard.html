@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NovaBank | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="balance-card">
+    <p>Hello, Jamal</p>
+    <h2>₦245,000.00</h2>
+    <span>Available Balance</span>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    🎉 Get 5% cashback on bill payments
+    
+    
+    🎉 Get 20% cashback on flight bookings 
+  </div>
+
+  <!-- Feature Grid -->
+  <div class="grid">
+    <div onclick="locked()">Transfer</div>
+    <div onclick="locked()">Bills</div>
+    <div onclick="locked()">Airtime</div>
+    <div onclick="locked()">Data</div>
+    <div onclick="locked()">Cards</div>
+    <div onclick="locked()">Loans</div>
+    <div onclick="locked()">Savings</div>
+    <div onclick="locked()">More</div>
+  </div>
+
+</div>
+
+<!-- Bottom Nav -->
+<div class="bottom-nav">
+  <span class="active">Home</span>
+  <span onclick="locked()">Services</span>
+  <span onclick="goProfile()">Profile</span>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <p>This feature is unavailable in prototype mode.</p>
+    <button onclick="closeModal()">OK</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
